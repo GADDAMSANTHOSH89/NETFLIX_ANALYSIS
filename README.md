@@ -40,6 +40,7 @@ This project analyzes the Netflix movies and TV shows dataset using Python. It p
 - `6_movie_duration_modern.png`: Movie duration
 - `7_top_directors_modern.png`: Top directors
 - `8_plotly_ratings_modern_dark.html`: Interactive ratings chart
+- OUTPUT_IMAGES LINK :- https://drive.google.com/drive/folders/1avkPtgNCd5r7FwoWvdjgJqNBF6sO7_w6?usp=sharing
 
 ## Summary of Insights
 - Netflix has more Movies than TV Shows.
